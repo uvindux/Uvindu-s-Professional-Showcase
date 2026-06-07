@@ -1,0 +1,18 @@
+export const COUNTRIES = [
+  { code: 'lk', name: 'Sri Lanka' },
+  { code: 'au', name: 'Australia' },
+  { code: 'my', name: 'Malaysia' },
+  { code: 'gb', name: 'United Kingdom' },
+  { code: 'se', name: 'Sweden' },
+  { code: 'in', name: 'India' },
+  { code: 'ca', name: 'Canada' },
+  { code: 'us', name: 'United States' },
+  { code: 'ae', name: 'United Arab Emirates' },
+  { code: 'sa', name: 'Saudi Arabia' },
+  { code: 'pk', name: 'Pakistan' },
+  { code: 'bd', name: 'Bangladesh' },
+  { code: 'ng', name: 'Nigeria' },
+  { code: 'eg', name: 'Egypt' },
+  { code: 'ph', name: 'Philippines' },
+  { code: 'sg', name: 'Singapore' },
+]
